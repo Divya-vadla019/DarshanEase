@@ -1,3 +1,8 @@
+**DarshanEase – Hassle-Free Temple Darshan Booking System**
+
+DarshanEase is a MERN-stack web application that simplifies temple visits by allowing devotees to explore temples, check darshan timings and availability, and book tickets online. It provides secure user authentication, booking management, organizer and admin dashboards, and a demo payment system, making pilgrimage planning easier, faster, and more convenient.
+
+
 # DarshanEase — MERN Temple Darshan Booking System
 
 A MERN temple discovery, darshan booking and management application with Devotee, Organizer and Admin roles.
