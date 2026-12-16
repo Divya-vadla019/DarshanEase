@@ -1,6 +1,7 @@
 # DarshanEase — MERN Temple Darshan Booking System
 
 A MERN temple discovery, darshan booking and management application with Devotee, Organizer and Admin roles.
+DarshanEase frontend deployment update.
 
 ## Stack
 - Frontend: React 18, Vite, React Router, Axios, Bootstrap
