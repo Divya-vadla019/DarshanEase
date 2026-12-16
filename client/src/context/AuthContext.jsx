@@ -7,15 +7,30 @@ export function AuthProvider({ children }) {
 	const [loading, setLoading] = useState(true);
 	useEffect(() => {
 		const token = localStorage.getItem("darshanease_token");
+
 		if (!token) {
 			setLoading(false);
 			return;
 		}
+
 		api
 			.get("/auth/me")
-			.then((r) => setUser(r.data.user))
-			.catch(() => localStorage.removeItem("darshanease_token"))
-			.finally(() => setLoading(false));
+			.then((r) => {
+				setUser(r.data.user);
+			})
+			.catch((error) => {
+				console.error(
+					"Authentication restoration failed:",
+					error.response?.status,
+					error.response?.data,
+				);
+
+				localStorage.removeItem("darshanease_token");
+				setUser(null);
+			})
+			.finally(() => {
+				setLoading(false);
+			});
 	}, []);
 	const acceptAuth = (data) => {
 		localStorage.setItem("darshanease_token", data.token);
