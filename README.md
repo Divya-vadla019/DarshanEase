@@ -62,3 +62,4 @@ Login is shared at `/login`. Login and registration pages intentionally hide the
 This is an academic/MVP application. Before production use, configure HTTPS, secure token storage, rate limiting, audit logs, backups, production image storage, official temple data verification, QR check-in verification and a real payment gateway with verified webhooks.
 ##Phase wise Documentation:
 View project documentation on google drive:https://drive.google.com/drive/folders/1D7OAQDCUgH4totxNPfT6Cv0DxdcNlbRw?usp=drive_link
+Video Demonstartion:https://drive.google.com/file/d/1oSTks-V2OJA0Wz6AK71cRsQ51Q4_GVsY/view?usp=drivesdk
